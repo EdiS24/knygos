@@ -1,0 +1,142 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    padding: 40px;
+}
+
+/* Headings */
+h1 {
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* Table */
+.table {
+    width:80%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table th,
+.table td {
+    padding: 12px 16px;
+    text-align: left;
+}
+
+.table th {
+    background-color: #f0f2f5;
+}
+
+.table tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+.table tr:hover {
+    background-color: #f1f7ff;
+}
+
+/* Links as buttons */
+a {
+    display: inline-block;
+    margin-top: 20px;
+    margin-right: 10px;
+    padding: 8px 14px;
+    text-decoration: none;
+    color: white;
+    background-color: #3b82f6;
+    border-radius: 6px;
+    transition: 0.2s ease;
+}
+
+a:hover {
+    background-color: #2563eb;
+}
+
+/* Form container */
+form {
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Form fields */
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+    outline: none;
+}
+
+/* Form labels */
+form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+/* Buttons inside form */
+form button,
+form input[type="submit"] {
+    display: inline-block;
+    margin-top: 10px;
+    margin-right: 10px;
+    padding: 8px 14px;
+    text-decoration: none;
+    color: white;
+    background-color: #3b82f6; /* blue */
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.2s ease;
+}
+
+form button:hover,
+form input[type="submit"]:hover {
+    background-color: #2563eb;
+}
+
+/* Optional: make buttons consistent with table buttons */
+button {
+    display: inline-block;
+    padding: 8px 14px;
+    text-decoration: none;
+    color: white;
+    border-radius: 6px;
+    transition: 0.2s ease;
+}
+
+button.red {
+    background-color: #ef4444;
+}
+
+button.red:hover {
+    background-color: #b91c1c;
+}

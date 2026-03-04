@@ -1,0 +1,48 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Knyga{% endblock %}
+
+{% block body %}
+    <h1>Knyga</h1>
+
+    <table class="table">
+        <tbody>
+            <tr>
+                <th>Id</th>
+                <td>{{ knyga.id }}</td>
+            </tr>
+            <tr>
+                <th>Pavadinimas</th>
+                <td>{{ knyga.pavadinimas }}</td>
+            </tr>
+            <tr>
+                <th>Autorius</th>
+                <td>{{ knyga.autorius }}</td>
+            </tr>
+            <tr>
+                <th>IsleidimoMetai</th>
+                <td>{{ knyga.isleidimoMetai }}</td>
+            </tr>
+            <tr>
+                <th>IsbnNumeris</th>
+                <td >{{ knyga.isbnNumeris}}</td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table">
+        <tbody>
+            <tr>
+            <a href="{{ path('app_knyga_index') }}">back to list</a>
+            </tr>
+            <tr>
+            <a href="{{ path('app_knyga_edit', {'id': knyga.id}) }}">edit</a></button>
+            </tr>
+            <tr>
+            {{ include('knyga/_delete_form.html.twig') }}
+            </tr>
+        </tbody>
+    </table>
+
+    
+    
+{% endblock %}

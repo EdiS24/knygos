@@ -1,0 +1,20 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Edit Knyga{% endblock %}
+
+{% block body %}
+    <h1>Edit Knyga</h1>
+
+    {{ include('knyga/_form.html.twig', {'button_label': 'Update'}) }}
+
+    <table class="table">
+        <tbody>
+            <tr>
+            <a href="{{ path('app_knyga_index') }}">back to list</a>
+            </tr>
+            <tr>
+            {{ include('knyga/_delete_form.html.twig') }}
+            </tr>
+        </tbody>
+    </table>
+{% endblock %}

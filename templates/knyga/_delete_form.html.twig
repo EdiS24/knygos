@@ -1,0 +1,4 @@
+<form method="post" action="{{ path('app_knyga_delete', {'id': knyga.id}) }}" onsubmit="return confirm('Are you sure you want to delete this item?');">
+    <input type="hidden" name="_token" value="{{ csrf_token('delete' ~ knyga.id) }}">
+    <button class="button red" class="btn">Delete</button>
+</form>

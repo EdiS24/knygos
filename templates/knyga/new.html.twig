@@ -1,0 +1,11 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}New Knyga{% endblock %}
+
+{% block body %}
+    <h1>Create new Knyga</h1>
+
+    {{ include('knyga/_form.html.twig') }}
+
+    <a href="{{ path('app_knyga_index') }}">back to list</a>
+{% endblock %}
