@@ -1,0 +1,5 @@
+- Run "composer install"
+- Import "knyga.sql"
+- If import "knyga.sql" does not work use "php bin/console doctrine:database:create" instead
+- If database is empty use "php bin/console doctrine:fixtures:load" to seed it
+- Start the server by running "symfony server:start"
